@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="YesMadam Automation Suite" verbose="2" thread-count="1">
+
+    <!-- Global listeners applied to all tests in this suite -->
+    <listeners>
+        <listener class-name="com.yesmadam.listeners.TestListener"/>
+    </listeners>
+
+    <test name="Home Page Tests">
+        <classes>
+            <class name="com.yesmadam.tests.TestHomePage"/>
+        </classes>
+    </test>
+
+</suite>
